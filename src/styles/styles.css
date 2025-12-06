@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #1f1f1f;
+  color: white;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.search-box {
+  width: 60%;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: 1px solid #b9b9ff;
+  outline: none;
+  margin-right: 10px;
+}
+
+.todo-list {
+  width: 60%;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #d6d6ff;
+  padding: 10px 0;
+  align-items: center;
+}
+
+.todo-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-btn {
+  cursor: pointer;
+  color: #7b61ff;
+  margin-left: 10px;
+}
+
+.strike {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Floating Add Button */
+.floating-btn {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  background: #7b61ff;
+  color: white;
+  padding: 18px 20px;
+  border-radius: 50%;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* Modal */
+.modal-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+body.dark .modal-box {
+  background: #2b2b2b;
+}
+
+.modal-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.empty-box img {
+  width: 250px;
+  opacity: 0.8;
+}
